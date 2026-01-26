@@ -1,8 +1,10 @@
 import React from 'react'
+import { Link } from "react-router-dom";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faHouse, faBriefcase } from "@fortawesome/free-solid-svg-icons"
 import Avatar from './Avatar'
 function Nav() {
+
   return (
     <div className='px-2'>
 
@@ -13,18 +15,22 @@ function Nav() {
         
         {/* navigation  */}
         <nav className='block text-emerald-600'>
-            <a href="" className='block p-2 rounded-lg bg-green-100 mb-2'>
+            <Link to="/">
+            
+            <a href="" className='block p-2 rounded-lg hover:bg-green-100 mb-2'>
                 <FontAwesomeIcon
                     icon={faHouse}
                     className="text-sm mr-2"
                 />
                 Dashboard</a>
+            </Link>
+            <Link to="/project">
             <a href="" className='block p-2 rounded-lg hover:bg-green-100 mb-2'>
                 <FontAwesomeIcon
                     icon={faBriefcase   }
                     className="text-sm mr-2 "
                 />
-                 Project</a>
+                 Project</a></Link>
         </nav>
 
 

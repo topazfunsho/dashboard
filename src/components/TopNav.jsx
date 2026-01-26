@@ -1,10 +1,16 @@
-import React from 'react'
+import React, { useState } from 'react'
 import Avatar from './Avatar'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faBell } from "@fortawesome/free-solid-svg-icons"
 import { faSearch } from "@fortawesome/free-solid-svg-icons"
+import Notification from './Notification'
 
 function TopNav() {
+
+    const[open, setOpen] = useState(false);
+
+    
+
   return (
     <div className='h-15 py-2 px-2 justify-between flex items-center'>
         <div></div>
@@ -20,7 +26,7 @@ function TopNav() {
                 /> 
             </div>
 
-            <div className='cursor-pointer mr-5 hover:bg-gray-100 rounded-full w-10 h-10 flex justify-center items-center'>
+            <div onClick={() => setOpen(true)} className='cursor-pointer mr-5 hover:bg-gray-100 rounded-full w-10 h-10 flex justify-center items-center'>
                 <FontAwesomeIcon
                     icon={faBell}
                     className="text-lg "
@@ -29,8 +35,15 @@ function TopNav() {
             </div>
             <Avatar />
         </div>
+
+
+
+
+        {/* modal  */}
+        {open && <Notification />}
     </div>
   )
 }
+
 
 export default TopNav
