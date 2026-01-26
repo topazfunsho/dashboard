@@ -1,15 +1,12 @@
-import React from 'react'
+import {useState} from 'react'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faUser } from "@fortawesome/free-solid-svg-icons"
-function Avatar() {
+function Avatar({onClick, className}) {
 
-  function handleProfile(){
-    alert('profile')
-  }
 
   return (
-    <div onClick={handleProfile} className="cursor-pointer">
-        <div className='border border-gray-200 hover:bg-emerald-400 w-10 h-10 rounded-full justify-center items-center flex'>
+    <div onClick={onClick} className="cursor-pointer">
+        <div className={`border border-gray-200 ${className} rounded-full justify-center items-center flex`}>
             <FontAwesomeIcon 
             icon={faUser}
             className=''/>
