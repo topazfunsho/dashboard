@@ -11,9 +11,9 @@ function Notification({ onClose }) {
 
         {/* notification details  */}
         <div>
-          <p className="py-5  border-b border-gray-200 w-full">yellow crump</p>
-          <p className="py-5  border-b border-gray-200 w-full">yellow crump</p>
-          <p className="py-5  border-b border-gray-200 w-full">yellow crump</p>
+          <p className="py-5 cursor-pointer border-b border-gray-200 w-full">yellow crump</p>
+          <p className="py-5 cursor-pointer border-b border-gray-200 w-full">yellow crump</p>
+          <p className="py-5 cursor-pointer border-b border-gray-200 w-full">yellow crump</p>
         </div>
       </div>
     </div>
